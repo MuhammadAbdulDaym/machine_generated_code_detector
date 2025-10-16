@@ -1,0 +1,30 @@
+
+---
+
+## 🧩 **requirements.txt**
+
+```txt
+# Core environment
+python>=3.10
+jupyter
+notebook
+
+# Data manipulation
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# NLP & text handling
+nltk
+regex
+
+# Machine learning utilities
+scikit-learn
+
+# Progress tracking
+tqdm
+
